@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Page</title>
+    <meta charset="UTF-8">
+</head>
+<body bgcolor='black' style='color:white'>
+
+    <!-- Replace Your Name Here -->
+    <h1>Gracious shekin.T</h1>
+
+    <h2>I am 18 years old. </h2>
+    <h2>I  am studying Bsc computer science at NMCC. </h2>
+    <h2>My hobby is playing badminton. </h2>
+    <p>
+        <!-- Write a short introduction about yourself. 
+             DO NOT include DOB or phone number. -->
+        Hello! My name is <strong>Gracious shekin</strong>. I am from <strong>palliyadi</strong></strong>.
+        I enjoy learning new skills and exploring creative ideas.
+    </p>
+
+    <h2>My Hobby</h2>
+    <p>
+        <!-- Write about your hobby here -->
+        My hobby is <strong>playing badminton</strong>. I enjoy it because it helps me relax and
+        keeps me motivated. It is an important part of my daily routine.It makes me to to be calm.It is important in my life.
+    </p>
+
+    <h2>My Future Goal</h2>
+    <p>
+        <!-- Write about your future goals here -->
+        In the future, I want to become <strong>web developer </strong>. I am working hard to
+        improve myself and gain the knowledge and skills needed to achieve it.
+    </p>
+    <hr>
+    <center>
+      <img src='IMG-20251128-WA0137.jpg' width='350'><br>
+      
+      <a href='https://youtube.com/shorts/fNaYXGKBlNU?si=RRJdfJHeCHZ3MEuF'>MY COLLEGE</a>
+    </center>
+
+</body>
+</html>
